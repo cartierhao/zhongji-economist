@@ -1,7 +1,6 @@
 name: 考点 / 题目纠错
 description: 指出表述不准确、过时或答案有误的内容
 title: "[Content] "
-labels: ["content"]
 body:
   - type: input
     id: location
