@@ -1,0 +1,32 @@
+{
+  "name": "zhongji-economist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "中级经济师（工商管理）48 章学习路径、考点清单、章节题库与间隔复习系统，单文件离线可用。",
+  "homepage": "https://cartierhao.github.io/zhongji-economist/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cartierhao/zhongji-economist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cartierhao/zhongji-economist/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "中级经济师",
+    "经济师",
+    "工商管理",
+    "备考",
+    "学习系统",
+    "spaced-repetition"
+  ],
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "build": "python3 scripts/build.py",
+    "validate": "node scripts/validate.mjs",
+    "test": "npm run validate && npm run build && node scripts/check-build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

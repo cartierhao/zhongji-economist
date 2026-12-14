@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Validate and build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate content and source
+        run: npm run validate
+
+      - name: Build single-file app
+        run: npm run build
+
+      - name: Verify build artifact
+        run: node scripts/check-build.mjs
+
+      - name: Upload site artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zhongji-economist-site
+          path: dist
+          retention-days: 14

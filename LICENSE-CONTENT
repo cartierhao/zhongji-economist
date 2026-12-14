@@ -1,0 +1,37 @@
+# 学习内容许可 / Content License
+
+Copyright (c) 2026 cartierhao
+
+本项目中的**考点清单、题目、解析、记忆锦囊、学习文案与截图**（以下统称“学习内容”）采用
+**知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）** 授权。
+
+This educational content is licensed under the
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License**.
+
+- 许可协议摘要：https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh
+- 完整法律文本：https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+## 你可以
+
+- **共享**：以任何媒介或格式复制、发行本内容。
+- **演绎**：修改、转换或以本内容为基础进行创作。
+
+只要你遵守许可条款，许可人不能撤销这些自由。
+
+## 你必须遵守
+
+- **署名**：注明来源为“中级经济师 · 通关学习系统（cartierhao）”，附上许可证链接，并说明是否作出修改。
+- **非商业性使用**：不得将本内容用于商业目的，包括但不限于付费课程、付费资料包、付费题库、引流变现或商业培训。
+- **相同方式共享**：若你修改、转换或以本内容为基础创作，你的贡献必须采用相同的 CC BY-NC-SA 4.0 许可。
+- **不得增加额外限制**：不得使用法律条款或技术措施限制他人做许可证允许的事。
+
+## 说明
+
+- **代码**（HTML、CSS、JavaScript、Python、GitHub Actions 配置）不在本许可范围内，按根目录 [LICENSE](LICENSE) 中的 MIT 许可授权。
+- 本项目是独立整理的学习资料，与官方考试机构无隶属关系；考试名称及相关标识归相应权利人所有。
+- 如需商业授权，请通过 GitHub Issues 联系维护者。
+
+建议署名格式：
+
+> 中级经济师 · 通关学习系统，作者 cartierhao，采用 CC BY-NC-SA 4.0 许可。
+> 来源：https://github.com/cartierhao/zhongji-economist

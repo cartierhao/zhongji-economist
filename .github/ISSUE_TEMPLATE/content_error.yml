@@ -1,0 +1,45 @@
+name: 考点 / 题目纠错
+description: 指出表述不准确、过时或答案有误的内容
+title: "[Content] "
+labels: ["content"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 位置
+      description: 章节名或题目 ID，例如 jj-14 / q-jj-14-2
+      placeholder: 经济基础 第 14 章 税收制度
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前内容
+      description: 请粘贴有问题的原文
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: 建议如何修改
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据
+      description: 官方大纲、教材版本、法条或权威资料链接
+      placeholder: 2026 年版《经济基础知识》第 X 章；或官方考试大纲链接
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 该修改基于公开、可查证的资料，未粘贴教材大段原文
+          required: true

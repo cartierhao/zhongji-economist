@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用说明
+    url: https://github.com/cartierhao/zhongji-economist#怎么用
+    about: 先看看如何打开、导入导出数据和调整考试日期
+  - name: 在线体验
+    url: https://cartierhao.github.io/zhongji-economist/
+    about: 在提交 Bug 前确认最新版本的表现
