@@ -29,15 +29,15 @@ jobs:
       - name: Prepare assets
         run: |
           mkdir -p release
-          cp dist/index.html "release/中级经济师通关学习系统.html"
+          cp dist/index.html "release/zhongji-economist.html"
           cd release
-          zip -q "../zhongji-economist-${GITHUB_REF_NAME}.zip" "中级经济师通关学习系统.html"
+          zip -q "../zhongji-economist-${GITHUB_REF_NAME}.zip" "zhongji-economist.html"
           ls -lh ..
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            release/中级经济师通关学习系统.html
+            release/zhongji-economist.html
             zhongji-economist-${{ github.ref_name }}.zip
           generate_release_notes: true

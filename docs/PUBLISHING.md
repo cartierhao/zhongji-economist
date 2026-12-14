@@ -110,7 +110,7 @@ git push origin v1.0.0
 `Release` workflow 会：
 
 - 构建单文件 `dist/index.html`；
-- 生成 `中级经济师通关学习系统.html`；
+- 生成 `zhongji-economist.html`；
 - 生成 `zhongji-economist-v1.0.0.zip`；
 - 创建 GitHub Release 并附加上述文件。
 
