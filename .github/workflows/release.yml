@@ -40,4 +40,4 @@ jobs:
           files: |
             release/zhongji-economist.html
             zhongji-economist-${{ github.ref_name }}.zip
-          generate_release_notes: true
+          body_path: .github/release-notes.md
