@@ -5,7 +5,8 @@
 ## 0. 发布前检查
 
 ```bash
-cd zhongji-economist
+# 本地目录为 econ-study；从 GitHub 克隆后目录名为 zhongji-economist
+cd econ-study
 npm test
 git status
 ```
